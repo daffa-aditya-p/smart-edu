@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Smart Education - Waste Management Impact</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&amp;family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00D166",
+                        "primary-dark": "#00A350",
+                        "background-light": "#FAFCFA",
+                        "background-dark": "#0B140E",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#15261A",
+                        "text-main": "#0F1A12",
+                        "text-muted": "#566E5B",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "sans": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.75rem", "lg": "1.25rem", "xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #00D166; border-radius: 10px; }
+        .progress-ring {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white font-sans overflow-x-hidden transition-colors duration-300">
+<div class="relative flex min-h-screen flex-col">
+<nav class="sticky top-0 z-50 w-full bg-surface-light/80 dark:bg-surface-dark/80 backdrop-blur-xl border-b border-gray-100 dark:border-gray-800 transition-colors">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10 flex h-20 items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl font-bold">eco</span>
+</div>
+<h2 class="text-text-main dark:text-white text-xl font-display font-black tracking-tight">Smart Edu</h2>
+</div>
+<div class="hidden lg:flex items-center gap-10">
+<div class="flex items-center gap-8">
+<a class="text-text-muted dark:text-gray-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-text-muted dark:text-gray-300 text-sm font-semibold hover:text-primary transition-colors" href="#features">Fitur Utama</a>
+<a class="text-text-muted dark:text-gray-300 text-sm font-semibold hover:text-primary transition-colors" href="#how-it-works">Mulai Beraksi</a>
+<a class="text-text-muted dark:text-gray-300 text-sm font-semibold hover:text-primary transition-colors" href="#">Papan Peringkat</a>
+</div>
+<button class="h-11 px-7 bg-primary hover:bg-primary-dark transition-all text-white text-sm font-bold rounded-full shadow-lg shadow-primary/25 hover:scale-105 active:scale-95">
+                    Mulai Belajar
+                </button>
+</div>
+<div class="lg:hidden flex items-center">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+</div>
+</nav>
+<header class="w-full pt-12 pb-20 relative overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10 flex flex-col lg:flex-row items-center gap-16">
+<div class="flex flex-col gap-8 lg:w-1/2">
+<div class="flex flex-col gap-5">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 w-fit">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="text-[11px] font-extrabold text-primary tracking-[0.1em] uppercase">Edisi Pejuang Lingkungan 2024</span>
+</div>
+<h1 class="text-text-main dark:text-white text-5xl md:text-6xl lg:text-7xl font-display font-black leading-[1.05] tracking-tight">
+                        Ubah Sampah Jadi <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-500">Aksi Nyata</span>
+</h1>
+<p class="text-text-muted dark:text-gray-400 text-lg md:text-xl font-medium leading-relaxed max-w-[540px]">
+                        Buktikan kontribusimu untuk bumi. Gunakan AI untuk memilah sampah dengan presisi dan kumpulkan poin prestasi setiap hari.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="h-14 px-10 bg-primary hover:bg-primary-dark transition-all text-white text-lg font-bold rounded-2xl shadow-2xl shadow-primary/30 flex items-center gap-3 group">
+                        Mulai Perjalananmu
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">trending_up</span>
+</button>
+<button class="h-14 px-8 bg-white dark:bg-surface-dark border-2 border-gray-100 dark:border-gray-800 hover:border-primary/40 text-text-main dark:text-white text-lg font-bold rounded-2xl transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">auto_awesome</span>
+                        Coba AI Scanner
+                    </button>
+</div>
+<div class="flex items-center gap-5 p-4 bg-white/50 dark:bg-surface-dark/50 rounded-2xl border border-gray-100 dark:border-gray-800 w-fit">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANOvZ6LN-bx8umZFd1qiFT9PsaxtqHVLyj8EvFCq9XC0jsSbE4gW48URhnHPelEYarZcN_9OJpfuUQTYSv4CbQY9KHLPeHTdgYCp1NC9VjRM_NOevk1QpJGi8oxk-jsYPvoidAiMV2tAA5pXUgD1mwZKya6JTRXRLOLM7N9qAh2BspBXAE1tr1sc30S8Lq-CA6OPF1mqOYT5lPDoduLYOVQ0nELFoN3s1z5d6RhGLtBQD3HaQ7bWlO01vVYoiLNF3fIATh8UIP5Ck')"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCFL61_Gp9aZI4nZnDl8Ko3loXXfU-GZ_rEJOKopSQmVsDfFDOyPSwHfk68_6mMmyaCsrdWwN9s5kiTFkUsNGAEKyFS7oNIDncoBv3Ia_Apqt5BGx4kneFDuF4tN7ID1DxpDzibL2NTNHjV9YS9ydvhaO22hYPPIc8JiSoZsTrAn93hP0K2cHkdvaSSKECcnR2gDERf8pIZ24jjNievERf_-SRP3jLXOa0yibratpyp3b2pnvauC7f1Alh5ko3BdzmI4Os_XyQIVog')"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAr006NKahOTuxzG-nw5xVsD1BXnhMItQzgQr_xyP3cWOHJBZZj4wO9IgoQhOiIZGROkq6idumBf6OAQ01XDDfMssKVgCUWqJyYAdco0CG-elCAqLI0f_s2CZxqnqMdHz_i2WvO1KGgGvj-jPxoDV3oIxfhtPt6g_ABkK3RK3Hkjw_UvbGRDflkVy94-W9tPwHzWEFmZXzK58Z-OilF7gBW49mBDYEVNXmttSQA5a_oMgs_v2uYzZNzv88R-rFouHDH7eu6gBxseZA')"></div>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-text-main dark:text-white">12,482+ Hero Bergabung</span>
+<span class="text-xs text-text-muted font-medium">85% menyelesaikan misi pertama</span>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-primary/20 rounded-full blur-[100px] animate-pulse"></div>
+<div class="absolute -bottom-20 -left-20 w-80 h-80 bg-blue-400/20 rounded-full blur-[100px] animate-pulse"></div>
+<div class="relative z-10 w-full aspect-[4/3] bg-center bg-no-repeat bg-contain rounded-[2.5rem] shadow-2xl overflow-hidden group" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3yAKp5n8GykIctpcqkiyZyqalhGA76Wncjz7QyeVbsKySJlRokwaPuzKxpq9zbdbXmr0YFhWFVMCiAQol3Zp-DazC2c3u6A3JgZ6OgAN5r-5oPJf6_n0ulG0j6aJgEhHxBSPuuKdMI9s_J_a-kOm44tpEMhhZbYnFB1MEFxZZj-AUZgy5OfpIBPbdiBpbyhQw-NXZiXrp-GkiZNZfrBkl-Cq62WlQ0iYGNbjC6-qEJEnQXFEYoUMHXLM99iwmnrAcV4EI1uuNFH4");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="absolute top-10 -right-6 bg-white dark:bg-surface-dark p-4 rounded-2xl shadow-2xl border border-gray-50 dark:border-gray-800 flex items-center gap-4 animate-bounce hover:animate-none cursor-default" style="animation-duration: 4s;">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary font-bold">eco</span>
+</div>
+<div>
+<div class="text-xs font-bold text-text-muted uppercase tracking-wider">Total Sampah Terolah</div>
+<div class="text-xl font-display font-black text-text-main dark:text-white">45,291 Kg</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="py-24 bg-gray-50 dark:bg-surface-dark/30">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-primary font-bold tracking-widest uppercase text-xs mb-3">Tantangan Kritis</span>
+<h2 class="text-text-main dark:text-white text-4xl md:text-5xl font-display font-black max-w-2xl leading-tight">Mengapa Aksi Kita Begitu Mendesak Sekarang?</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 rounded-[2rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:shadow-2xl hover:shadow-primary/5 transition-all group">
+<div class="size-16 rounded-2xl bg-red-50 dark:bg-red-950/30 flex items-center justify-center text-red-500 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">warning</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4">Krisis Mikroplastik</h3>
+<p class="text-text-muted dark:text-gray-400 leading-relaxed font-medium">80% sampah plastik di laut berasal dari pengelolaan daratan yang buruk, meracuni rantai makanan kita.</p>
+</div>
+<div class="p-8 rounded-[2rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:shadow-2xl hover:shadow-primary/5 transition-all group">
+<div class="size-16 rounded-2xl bg-amber-50 dark:bg-amber-950/30 flex items-center justify-center text-amber-500 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">psychology_alt</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4">Buta Klasifikasi</h3>
+<p class="text-text-muted dark:text-gray-400 leading-relaxed font-medium">7 dari 10 orang masih salah membedakan kategori sampah, menyebabkan proses daur ulang gagal total.</p>
+</div>
+<div class="p-8 rounded-[2rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:shadow-2xl hover:shadow-primary/5 transition-all group">
+<div class="size-16 rounded-2xl bg-blue-50 dark:bg-blue-950/30 flex items-center justify-center text-blue-500 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">cloud_off</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4">Emisi Gas Metana</h3>
+<p class="text-text-muted dark:text-gray-400 leading-relaxed font-medium">Sampah organik yang tercampur di TPA melepaskan metana yang 25x lebih berbahaya dari CO2.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-background-dark border-y border-gray-100 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+<div class="lg:w-1/2 space-y-6">
+<span class="text-blue-500 font-bold tracking-widest uppercase text-xs">Pencapaian Komunitas</span>
+<h2 class="text-text-main dark:text-white text-4xl md:text-5xl font-display font-black leading-tight">Dampak Nyata yang Kita Ciptakan Bersama</h2>
+<p class="text-text-muted dark:text-gray-400 text-lg leading-relaxed">Kami tidak hanya berbicara tentang teori. Setiap foto yang kamu ambil dan setiap sampah yang kamu pilah tercatat sebagai kontribusi nyata bagi kelestarian bumi.</p>
+<div class="pt-4 flex items-center gap-4 text-primary font-bold">
+<span class="material-symbols-outlined">analytics</span>
+<span>Lihat Laporan Dampak Lengkap</span>
+</div>
+</div>
+<div class="lg:w-1/2 grid grid-cols-2 gap-6 w-full">
+<div class="p-8 rounded-[2.5rem] bg-primary/5 border border-primary/10 flex flex-col gap-2 group hover:bg-primary transition-colors duration-500">
+<div class="text-4xl md:text-5xl font-display font-black text-primary group-hover:text-white">98%</div>
+<div class="text-sm font-bold text-text-muted uppercase tracking-wider group-hover:text-white/80">Akurasi Deteksi AI</div>
+<p class="text-xs font-medium text-text-muted/70 group-hover:text-white/60">Berdasarkan 1.2jt scan bulan ini</p>
+</div>
+<div class="p-8 rounded-[2.5rem] bg-blue-500/5 border border-blue-500/10 flex flex-col gap-2 group hover:bg-blue-500 transition-colors duration-500">
+<div class="text-4xl md:text-5xl font-display font-black text-blue-500 group-hover:text-white">15k+</div>
+<div class="text-sm font-bold text-text-muted uppercase tracking-wider group-hover:text-white/80">Pohon Terselamatkan</div>
+<p class="text-xs font-medium text-text-muted/70 group-hover:text-white/60">Lewat daur ulang kertas aktif</p>
+</div>
+<div class="p-8 rounded-[2.5rem] bg-amber-500/5 border border-amber-500/10 flex flex-col gap-2 group hover:bg-amber-500 transition-colors duration-500">
+<div class="text-4xl md:text-5xl font-display font-black text-amber-500 group-hover:text-white">320t</div>
+<div class="text-sm font-bold text-text-muted uppercase tracking-wider group-hover:text-white/80">Sampah Terpilah</div>
+<p class="text-xs font-medium text-text-muted/70 group-hover:text-white/60">Tersebar di 25 kota besar</p>
+</div>
+<div class="p-8 rounded-[2.5rem] bg-purple-500/5 border border-purple-500/10 flex flex-col gap-2 group hover:bg-purple-500 transition-colors duration-500">
+<div class="text-4xl md:text-5xl font-display font-black text-purple-500 group-hover:text-white">850+</div>
+<div class="text-sm font-bold text-text-muted uppercase tracking-wider group-hover:text-white/80">Sekolah Aktif</div>
+<p class="text-xs font-medium text-text-muted/70 group-hover:text-white/60">Kurikulum lingkungan terintegrasi</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24" id="features">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-16">
+<div class="max-w-xl">
+<span class="text-primary font-bold tracking-widest uppercase text-xs mb-3">Teknologi Masa Depan</span>
+<h2 class="text-text-main dark:text-white text-4xl md:text-5xl font-display font-black leading-tight">Fitur Cerdas untuk Hasil Berdampak</h2>
+</div>
+<button class="flex items-center gap-3 text-primary font-bold group">
+                    Eksplorasi Semua Teknologi <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group p-8 rounded-[2.5rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:border-primary/50 transition-all hover:-translate-y-2">
+<div class="size-16 rounded-2xl bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-blue-500 mb-8 group-hover:bg-blue-500 group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">photo_camera</span>
+</div>
+<h3 class="text-xl font-display font-black mb-3">Scanner Sampah AI</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-6 font-medium">Deteksi instan jenis sampah via kamera dan dapatkan instruksi pemilahan yang tepat secara real-time.</p>
+<div class="h-1 w-12 bg-blue-100 dark:bg-blue-900/40 rounded-full group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="group p-8 rounded-[2.5rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:border-primary/50 transition-all hover:-translate-y-2">
+<div class="size-16 rounded-2xl bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-500 mb-8 group-hover:bg-green-500 group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">forum</span>
+</div>
+<h3 class="text-xl font-display font-black mb-3">Asisten Edukasi 24/7</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-6 font-medium">Tanya apa pun tentang daur ulang, kompos, atau kebijakan lingkungan pada chatbot cerdas kami.</p>
+<div class="h-1 w-12 bg-green-100 dark:bg-green-900/40 rounded-full group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="group p-8 rounded-[2.5rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:border-primary/50 transition-all hover:-translate-y-2 relative">
+<div class="absolute top-6 right-6 px-3 py-1 bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400 text-[10px] font-black rounded-full uppercase">Baru</div>
+<div class="size-16 rounded-2xl bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center text-purple-500 mb-8 group-hover:bg-purple-500 group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">videogame_asset</span>
+</div>
+<h3 class="text-xl font-display font-black mb-3">Eco-Missions Game</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-6 font-medium">Selesaikan tantangan harian di dunia nyata untuk mendapatkan lencana dan hadiah menarik.</p>
+<div class="h-1 w-12 bg-purple-100 dark:bg-purple-900/40 rounded-full group-hover:w-full transition-all duration-500"></div>
+</div>
+<div class="group p-8 rounded-[2.5rem] bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 hover:border-primary/50 transition-all hover:-translate-y-2">
+<div class="size-16 rounded-2xl bg-amber-50 dark:bg-amber-900/20 flex items-center justify-center text-amber-500 mb-8 group-hover:bg-amber-500 group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-3xl">auto_stories</span>
+</div>
+<h3 class="text-xl font-display font-black mb-3">Modul Interaktif</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed mb-6 font-medium">Materi kurikulum yang disesuaikan untuk usia 9-15 tahun agar belajar lingkungan tetap seru.</p>
+<div class="h-1 w-12 bg-amber-100 dark:bg-amber-900/40 rounded-full group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-gray-50 dark:bg-surface-dark/20" id="how-it-works">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="text-center mb-20">
+<span class="text-primary font-bold tracking-widest uppercase text-xs mb-3">Alur Kesuksesan</span>
+<h2 class="text-text-main dark:text-white text-4xl md:text-5xl font-display font-black">3 Langkah Menjadi Pahlawan</h2>
+</div>
+<div class="flex flex-col md:flex-row gap-12 relative">
+<div class="flex-1 flex flex-col items-center text-center group">
+<div class="relative size-32 mb-8 flex items-center justify-center">
+<svg class="absolute inset-0 size-full" viewBox="0 0 100 100">
+<circle class="text-gray-200 dark:text-gray-800" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-primary progress-ring" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-dasharray="282.7" stroke-dashoffset="197.9" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="size-24 rounded-full bg-white dark:bg-surface-dark shadow-xl flex items-center justify-center text-primary z-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl font-bold">menu_book</span>
+</div>
+<div class="absolute -top-2 -right-2 size-10 rounded-full bg-primary text-white flex items-center justify-center font-black shadow-lg">1</div>
+</div>
+<h3 class="text-2xl font-display font-black mb-3">Eksplorasi Ilmu</h3>
+<p class="text-text-muted dark:text-gray-400 font-medium">Pahami kenapa bumi butuh bantuanmu lewat modul visual yang interaktif.</p>
+<div class="mt-4 text-xs font-bold text-primary uppercase">Misi Selesai: 100%</div>
+</div>
+<div class="hidden md:flex items-center pt-16">
+<span class="material-symbols-outlined text-gray-300 text-4xl">trending_flat</span>
+</div>
+<div class="flex-1 flex flex-col items-center text-center group">
+<div class="relative size-32 mb-8 flex items-center justify-center">
+<svg class="absolute inset-0 size-full" viewBox="0 0 100 100">
+<circle class="text-gray-200 dark:text-gray-800" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-blue-500 progress-ring" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-dasharray="282.7" stroke-dashoffset="141.3" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="size-24 rounded-full bg-white dark:bg-surface-dark shadow-xl flex items-center justify-center text-blue-500 z-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl font-bold">scan</span>
+</div>
+<div class="absolute -top-2 -right-2 size-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-black shadow-lg">2</div>
+</div>
+<h3 class="text-2xl font-display font-black mb-3">Identifikasi AI</h3>
+<p class="text-text-muted dark:text-gray-400 font-medium">Gunakan AI Scanner untuk memastikan setiap sampah terpilah di tempat yang benar.</p>
+<div class="mt-4 text-xs font-bold text-blue-500 uppercase">Misi Berjalan: 50%</div>
+</div>
+<div class="hidden md:flex items-center pt-16">
+<span class="material-symbols-outlined text-gray-300 text-4xl">trending_flat</span>
+</div>
+<div class="flex-1 flex flex-col items-center text-center group">
+<div class="relative size-32 mb-8 flex items-center justify-center">
+<svg class="absolute inset-0 size-full" viewBox="0 0 100 100">
+<circle class="text-gray-200 dark:text-gray-800" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-amber-500 progress-ring" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-dasharray="282.7" stroke-dashoffset="240.3" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="size-24 rounded-full bg-white dark:bg-surface-dark shadow-xl flex items-center justify-center text-amber-500 z-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl font-bold">military_tech</span>
+</div>
+<div class="absolute -top-2 -right-2 size-10 rounded-full bg-amber-500 text-white flex items-center justify-center font-black shadow-lg">3</div>
+</div>
+<h3 class="text-2xl font-display font-black mb-3">Raih Prestasi</h3>
+<p class="text-text-muted dark:text-gray-400 font-medium">Kumpulkan poin dampak dan naikkan level profilmu di papan peringkat global.</p>
+<div class="mt-4 text-xs font-bold text-amber-500 uppercase">Belum Dimulai: 15%</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 md:px-10 py-24">
+<div class="max-w-[1280px] mx-auto">
+<div class="relative overflow-hidden rounded-[3rem] bg-background-dark p-12 md:p-24 text-center">
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-500/10 rounded-full blur-[100px] translate-y-1/2 -translate-x-1/2"></div>
+<div class="relative z-10 flex flex-col items-center gap-8">
+<div class="inline-flex px-5 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm">
+<span class="text-primary text-sm font-bold tracking-widest uppercase">Gratis &amp; Tanpa Batas</span>
+</div>
+<h2 class="text-white text-4xl md:text-6xl font-display font-black leading-tight max-w-3xl">
+                        Siap Memulai Perubahan Hari Ini?
+                    </h2>
+<p class="text-gray-400 text-lg md:text-xl max-w-xl font-medium">
+                        Bergabunglah dengan ribuan siswa lainnya yang telah membuktikan bahwa peduli lingkungan itu keren dan berdampak nyata.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<button class="h-16 px-12 bg-primary hover:bg-primary-dark transition-all text-white text-xl font-bold rounded-2xl shadow-2xl shadow-primary/20 hover:scale-105 active:scale-95">
+                            Gabung Komunitas Kami
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 py-20">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<div class="size-9 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl font-bold">eco</span>
+</div>
+<span class="text-text-main dark:text-white text-xl font-display font-black">Smart Edu</span>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm font-medium leading-relaxed">Platform edukasi berbasis AI pertama di Indonesia yang fokus pada aksi nyata pengelolaan sampah anak-anak.</p>
+</div>
+<div>
+<h4 class="font-display font-black text-text-main dark:text-white mb-6">Platform</h4>
+<ul class="space-y-4 text-sm font-semibold text-text-muted dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Modul Belajar</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">AI Scanner</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Eco Games</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Papan Peringkat</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-display font-black text-text-main dark:text-white mb-6">Pencapaian Kolektif</h4>
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-gray-50 dark:bg-surface-dark border border-gray-100 dark:border-gray-800">
+<div class="text-xl font-display font-black text-primary">824,192 kg</div>
+<div class="text-[10px] font-bold text-text-muted uppercase tracking-wider">Sampah Terpilah Komunitas</div>
+</div>
+<div class="p-4 rounded-xl bg-gray-50 dark:bg-surface-dark border border-gray-100 dark:border-gray-800">
+<div class="text-xl font-display font-black text-blue-500">1.2 Juta+</div>
+<div class="text-[10px] font-bold text-text-muted uppercase tracking-wider">Deteksi AI Sukses</div>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-display font-black text-text-main dark:text-white mb-6">Ikuti Perjalanan</h4>
+<div class="flex gap-4">
+<a class="size-10 rounded-xl bg-gray-50 dark:bg-surface-dark flex items-center justify-center text-text-muted hover:text-primary transition-all border border-gray-100 dark:border-gray-800" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="size-10 rounded-xl bg-gray-50 dark:bg-surface-dark flex items-center justify-center text-text-muted hover:text-primary transition-all border border-gray-100 dark:border-gray-800" href="#"><span class="material-symbols-outlined">language</span></a>
+<a class="size-10 rounded-xl bg-gray-50 dark:bg-surface-dark flex items-center justify-center text-text-muted hover:text-primary transition-all border border-gray-100 dark:border-gray-800" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-gray-100 dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold text-gray-400">
+<p>© 2024 Smart Education. Dikembangkan dengan ❤️ untuk Masa Depan Bumi.</p>
+<div class="flex gap-6">
+<a class="hover:text-text-main transition-colors" href="#">Kebijakan Privasi</a>
+<a class="hover:text-text-main transition-colors" href="#">Syarat &amp; Ketentuan</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
