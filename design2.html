@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Smart Education - Data-Driven Waste Management</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2D6A4F",
+                        "primary-accent": "#52B788",
+                        "secondary": "#1B4332",
+                        "teal-deep": "#081C15",
+                        "background-light": "#F8FAF9",
+                        "surface-light": "#ffffff",
+                        "text-main": "#081C15",
+                        "text-muted": "#4B6256",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body { @apply bg-background-light text-text-main font-display antialiased selection:bg-primary-accent/30; }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-data-card {
+            @apply bg-white/80 backdrop-blur-md border border-white/50 shadow-2xl rounded-2xl p-4;
+        }
+        .stat-badge {
+            @apply px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<div class="relative flex min-h-screen flex-col">
+<nav class="sticky top-0 z-50 w-full bg-surface-light/80 backdrop-blur-lg border-b border-gray-100">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="size-10 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-2xl">monitoring</span>
+</div>
+<div class="flex flex-col leading-none">
+<h2 class="text-text-main text-xl font-extrabold tracking-tight">EcoStats</h2>
+<span class="text-[10px] text-primary font-bold uppercase tracking-[0.2em]">Smart Education</span>
+</div>
+</div>
+<div class="hidden lg:flex items-center gap-10">
+<div class="flex items-center gap-8">
+<a class="text-text-main/70 text-sm font-semibold hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-text-main/70 text-sm font-semibold hover:text-primary transition-colors" href="#features">Metodologi</a>
+<a class="text-text-main/70 text-sm font-semibold hover:text-primary transition-colors" href="#how-it-works">Kurikulum</a>
+<a class="text-text-main/70 text-sm font-semibold hover:text-primary transition-colors" href="#">Publikasi</a>
+</div>
+<div class="h-6 w-[1px] bg-gray-200"></div>
+<button class="bg-primary hover:bg-secondary text-white text-sm font-bold px-6 py-3 rounded-xl transition-all shadow-lg shadow-primary/20 flex items-center gap-2">
+                    Mulai Belajar
+                    <span class="material-symbols-outlined text-sm">trending_up</span>
+</button>
+</div>
+<button class="lg:hidden text-text-main">
+<span class="material-symbols-outlined text-3xl">menu_open</span>
+</button>
+</div>
+</nav>
+<section class="relative pt-12 pb-24 overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10 lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+<div class="flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-accent opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="text-xs font-bold text-primary tracking-wide uppercase">AI-Driven Environmental Analytics</span>
+</div>
+<h1 class="text-5xl md:text-6xl lg:text-7xl font-black text-text-main leading-[1.05] tracking-tight">
+                    Transformasi <span class="text-primary">Data</span> Menjadi Aksi Nyata.
+                </h1>
+<p class="text-lg text-text-muted leading-relaxed max-w-xl">
+                    Lebih dari sekadar edukasi, kami menggunakan mesin pembelajaran untuk menganalisis 175.000+ data pemilahan sampah guna membentuk generasi yang sadar ekosistem secara presisi.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary hover:bg-secondary text-white font-bold px-8 py-4 rounded-2xl transition-all shadow-2xl shadow-primary/30 transform hover:-translate-y-1">
+                        Akses Platform Data
+                    </button>
+<button class="bg-white border-2 border-gray-100 hover:border-primary/30 text-text-main font-bold px-8 py-4 rounded-2xl transition-all flex items-center gap-3">
+                        Lihat Paper Riset
+                        <span class="material-symbols-outlined">description</span>
+</button>
+</div>
+<div class="grid grid-cols-3 gap-6 pt-4 border-t border-gray-100">
+<div>
+<div class="text-2xl font-black text-primary">94%</div>
+<div class="text-[10px] uppercase font-bold text-text-muted tracking-widest">Akurasi AI</div>
+</div>
+<div>
+<div class="text-2xl font-black text-primary">12.4t</div>
+<div class="text-[10px] uppercase font-bold text-text-muted tracking-widest">Sampah Terpilah</div>
+</div>
+<div>
+<div class="text-2xl font-black text-primary">150+</div>
+<div class="text-[10px] uppercase font-bold text-text-muted tracking-widest">Sekolah Mitra</div>
+</div>
+</div>
+</div>
+<div class="mt-16 lg:mt-0 relative">
+<div class="relative z-10 rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white group">
+<div class="aspect-[4/5] bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3yAKp5n8GykIctpcqkiyZyqalhGA76Wncjz7QyeVbsKySJlRokwaPuzKxpq9zbdbXmr0YFhWFVMCiAQol3Zp-DazC2c3u6A3JgZ6OgAN5r-5oPJf6_n0ulG0j6aJgEhHxBSPuuKdMI9s_J_a-kOm44tpEMhhZbYnFB1MEFxZZj-AUZgy5OfpIBPbdiBpbyhQw-NXZiXrp-GkiZNZfrBkl-Cq62WlQ0iYGNbjC6-qEJEnQXFEYoUMHXLM99iwmnrAcV4EI1uuNFH4");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex flex-col justify-end p-8">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary-accent">verified</span>
+<span class="text-white text-sm font-bold">Real-time Classification Active</span>
+</div>
+<div class="h-1 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary-accent w-[94.2%]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute -top-6 -right-6 hero-data-card animate-bounce" style="animation-duration: 4s;">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<div class="text-[10px] text-text-muted font-bold uppercase">Prediksi Bulanan</div>
+<div class="text-lg font-black">+24% Efisiensi</div>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-10 -left-10 hero-data-card w-64">
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold">Material Flow</span>
+<span class="stat-badge bg-green-100 text-green-700">Live</span>
+</div>
+<div class="flex gap-1 h-12 items-end">
+<div class="flex-1 bg-primary/20 h-[40%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/40 h-[60%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary-accent h-[90%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/60 h-[75%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary h-[100%] rounded-t-sm"></div>
+</div>
+<div class="text-[10px] text-text-muted text-center italic">Optimalisasi rute distribusi daur ulang</div>
+</div>
+</div>
+<div class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140%] h-[140%] bg-primary/5 rounded-full blur-[100px]"></div>
+</div>
+</div>
+</section>
+<section class="bg-teal-deep py-24">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="text-center mb-16 max-w-2xl mx-auto">
+<span class="text-primary-accent font-bold tracking-[0.3em] uppercase text-xs">Statistical Context</span>
+<h2 class="text-white text-4xl font-bold mt-4 leading-tight">Urgensi Penanganan Berbasis Data</h2>
+<p class="text-gray-400 mt-4">Tanpa pemahaman statistik, upaya kita hanya akan menjadi gerakan tanpa arah. Berikut adalah realitas lapangan yang kita hadapi.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white/5 border border-white/10 p-8 rounded-[2rem] hover:bg-white/[0.08] transition-all group">
+<div class="flex justify-between items-start mb-6">
+<div class="size-14 rounded-2xl bg-red-500/20 flex items-center justify-center text-red-400 border border-red-500/30">
+<span class="material-symbols-outlined text-3xl">delete_sweep</span>
+</div>
+<div class="text-right">
+<div class="text-2xl font-black text-red-400">6.8M</div>
+<div class="text-[10px] text-gray-500 font-bold uppercase tracking-widest">Ton / Tahun</div>
+</div>
+</div>
+<h3 class="text-white text-xl font-bold mb-3">Akumulasi Plastik</h3>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">Hanya 9% dari total limbah plastik yang berhasil didaur ulang secara global setiap tahunnya.</p>
+<div class="flex items-center gap-2">
+<div class="flex-1 h-2 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-red-500 w-[9%]"></div>
+</div>
+<span class="text-[10px] font-bold text-red-400">9% RECYCLED</span>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 p-8 rounded-[2rem] hover:bg-white/[0.08] transition-all group">
+<div class="flex justify-between items-start mb-6">
+<div class="size-14 rounded-2xl bg-orange-500/20 flex items-center justify-center text-orange-400 border border-orange-500/30">
+<span class="material-symbols-outlined text-3xl">error_med</span>
+</div>
+<div class="text-right">
+<div class="text-2xl font-black text-orange-400">72%</div>
+<div class="text-[10px] text-gray-500 font-bold uppercase tracking-widest">Miskonsepsi</div>
+</div>
+</div>
+<h3 class="text-white text-xl font-bold mb-3">Anomali Pemilahan</h3>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">Sebagian besar populasi mengaku bingung membedakan antara sampah organik dan residu medis.</p>
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-full border-4 border-orange-500/30 border-t-orange-500 rotate-45"></div>
+<span class="text-[10px] font-bold text-orange-400 uppercase tracking-widest">Complexity Gap</span>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 p-8 rounded-[2rem] hover:bg-white/[0.08] transition-all group">
+<div class="flex justify-between items-start mb-6">
+<div class="size-14 rounded-2xl bg-blue-500/20 flex items-center justify-center text-blue-400 border border-blue-500/30">
+<span class="material-symbols-outlined text-3xl">cloud_done</span>
+</div>
+<div class="text-right">
+<div class="text-2xl font-black text-blue-400">14.3%</div>
+<div class="text-[10px] text-gray-500 font-bold uppercase tracking-widest">Emisi Global</div>
+</div>
+</div>
+<h3 class="text-white text-xl font-bold mb-3">Dampak Karbon</h3>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">Pengelolaan limbah yang buruk berkontribusi langsung pada peningkatan gas rumah kaca secara eksponensial.</p>
+<div class="flex gap-1">
+<div class="size-1.5 rounded-full bg-blue-400"></div>
+<div class="size-1.5 rounded-full bg-blue-400"></div>
+<div class="size-1.5 rounded-full bg-white/20"></div>
+<div class="size-1.5 rounded-full bg-white/20"></div>
+<div class="size-1.5 rounded-full bg-white/20"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-surface-light" id="features">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+<div class="max-w-xl">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-xs">Feature Ecosystem</span>
+<h2 class="text-text-main text-4xl font-extrabold mt-3">Inovasi Teknologi Terintegrasi</h2>
+<p class="text-text-muted mt-4">Platform kami menyediakan perangkat komprehensif untuk pengumpulan data dan pembelajaran adaptif.</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-bold border-b-2 border-primary/10 hover:border-primary transition-all pb-1">
+                    Pelajari SDK Kami <span class="material-symbols-outlined">api</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group bg-background-light p-8 rounded-3xl hover:bg-white hover:shadow-2xl hover:shadow-primary/5 transition-all border border-transparent hover:border-primary/10">
+<div class="size-16 rounded-2xl bg-primary text-white flex items-center justify-center mb-6 shadow-xl shadow-primary/20 transition-transform group-hover:-translate-y-2">
+<span class="material-symbols-outlined text-3xl">photo_camera</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Computer Vision</h4>
+<p class="text-sm text-text-muted leading-relaxed">Klasifikasi sampah real-time berbasis YOLOv8 dengan dataset 50k+ gambar lingkungan lokal.</p>
+</div>
+<div class="group bg-background-light p-8 rounded-3xl hover:bg-white hover:shadow-2xl hover:shadow-primary/5 transition-all border border-transparent hover:border-primary/10">
+<div class="size-16 rounded-2xl bg-teal-600 text-white flex items-center justify-center mb-6 shadow-xl shadow-teal-600/20 transition-transform group-hover:-translate-y-2">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Adaptive Chatbot</h4>
+<p class="text-sm text-text-muted leading-relaxed">LLM yang dilatih khusus untuk regulasi pengelolaan limbah nasional dan solusi DIY daur ulang.</p>
+</div>
+<div class="group bg-background-light p-8 rounded-3xl hover:bg-white hover:shadow-2xl hover:shadow-primary/5 transition-all border border-transparent hover:border-primary/10 relative overflow-hidden">
+<div class="absolute top-4 right-4"><span class="stat-badge bg-primary/10 text-primary">Lab-Stage</span></div>
+<div class="size-16 rounded-2xl bg-indigo-600 text-white flex items-center justify-center mb-6 shadow-xl shadow-indigo-600/20 transition-transform group-hover:-translate-y-2">
+<span class="material-symbols-outlined text-3xl">videogame_asset</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Simulasi Ekonomi</h4>
+<p class="text-sm text-text-muted leading-relaxed">Game simulasi pasar daur ulang untuk memahami rantai nilai material bekas di industri.</p>
+</div>
+<div class="group bg-background-light p-8 rounded-3xl hover:bg-white hover:shadow-2xl hover:shadow-primary/5 transition-all border border-transparent hover:border-primary/10">
+<div class="size-16 rounded-2xl bg-orange-600 text-white flex items-center justify-center mb-6 shadow-xl shadow-orange-600/20 transition-transform group-hover:-translate-y-2">
+<span class="material-symbols-outlined text-3xl">inventory_2</span>
+</div>
+<h4 class="text-xl font-bold mb-3">Material Ledger</h4>
+<p class="text-sm text-text-muted leading-relaxed">Pencatatan digital dampak pengurangan karbon untuk setiap aksi pemilahan yang terverifikasi.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-light" id="how-it-works">
+<div class="max-w-[1000px] mx-auto px-6">
+<div class="text-center mb-20">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-xs">Execution Pipeline</span>
+<h2 class="text-text-main text-4xl font-extrabold mt-3">Metodologi Implementasi</h2>
+</div>
+<div class="relative">
+<div class="absolute left-8 top-0 bottom-0 w-0.5 bg-gray-200 lg:hidden"></div>
+<div class="hidden lg:block absolute top-12 left-0 right-0 h-0.5 bg-gray-200"></div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12 relative">
+<div class="flex lg:flex-col items-start lg:items-center gap-6 text-left lg:text-center group">
+<div class="size-16 rounded-full bg-white border-4 border-primary shadow-xl z-10 flex items-center justify-center shrink-0 transition-transform group-hover:scale-110">
+<span class="font-black text-primary text-xl">01</span>
+</div>
+<div>
+<h5 class="text-lg font-bold text-text-main mb-2">Ingestion</h5>
+<p class="text-sm text-text-muted">Proses pembelajaran kognitif melalui modul interaktif yang disesuaikan dengan kurikulum ESG.</p>
+</div>
+</div>
+<div class="flex lg:flex-col items-start lg:items-center gap-6 text-left lg:text-center group">
+<div class="size-16 rounded-full bg-white border-4 border-primary-accent shadow-xl z-10 flex items-center justify-center shrink-0 transition-transform group-hover:scale-110">
+<span class="font-black text-primary-accent text-xl">02</span>
+</div>
+<div>
+<h5 class="text-lg font-bold text-text-main mb-2">Analysis</h5>
+<p class="text-sm text-text-muted">Interaksi dengan asisten AI untuk validasi jenis material dan estimasi nilai daur ulang.</p>
+</div>
+</div>
+<div class="flex lg:flex-col items-start lg:items-center gap-6 text-left lg:text-center group">
+<div class="size-16 rounded-full bg-primary shadow-xl z-10 flex items-center justify-center shrink-0 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-white text-2xl">rocket_launch</span>
+</div>
+<div>
+<h5 class="text-lg font-bold text-text-main mb-2">Impact Reporting</h5>
+<p class="text-sm text-text-muted">Konversi aksi fisik menjadi laporan dampak lingkungan yang terukur dan dapat diaudit.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6">
+<div class="max-w-[1200px] mx-auto">
+<div class="relative bg-teal-deep rounded-[3rem] p-12 md:p-20 overflow-hidden text-center">
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/20 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-primary-accent/10 blur-[100px] rounded-full translate-y-1/2 -translate-x-1/2"></div>
+<div class="relative z-10 max-w-3xl mx-auto flex flex-col items-center gap-8">
+<h2 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-tight">
+                        Bersiap untuk Menjadi Agen Perubahan Berbasis Riset?
+                    </h2>
+<p class="text-gray-400 text-lg md:text-xl">
+                        Bergabunglah dalam jaringan data lingkungan terbesar di Asia Tenggara dan mulai kontribusimu untuk bumi yang lebih sehat.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<button class="bg-primary hover:bg-primary-accent text-white font-bold px-10 py-5 rounded-2xl transition-all shadow-2xl shadow-primary/40 text-lg">
+                            Daftar Sekarang (Gratis)
+                        </button>
+<button class="bg-white/10 hover:bg-white/20 text-white font-bold px-10 py-5 rounded-2xl transition-all border border-white/20 text-lg">
+                            Hubungi Kemitraan
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="border-t border-gray-100 py-20 bg-white">
+<div class="max-w-[1280px] mx-auto px-6 md:px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">monitoring</span>
+</div>
+<span class="text-text-main text-lg font-black uppercase tracking-tight">EcoStats</span>
+</div>
+<p class="text-sm text-text-muted leading-relaxed">Platform edukasi manajemen limbah berbasis AI dan data science untuk masa depan berkelanjutan.</p>
+</div>
+<div>
+<h6 class="text-sm font-black uppercase tracking-widest text-text-main mb-6">Platform</h6>
+<ul class="flex flex-col gap-4 text-sm text-text-muted font-medium">
+<li><a class="hover:text-primary" href="#">Ecosystem Map</a></li>
+<li><a class="hover:text-primary" href="#">Data Transparency</a></li>
+<li><a class="hover:text-primary" href="#">AI Models</a></li>
+<li><a class="hover:text-primary" href="#">API Documentation</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-sm font-black uppercase tracking-widest text-text-main mb-6">Resources</h6>
+<ul class="flex flex-col gap-4 text-sm text-text-muted font-medium">
+<li><a class="hover:text-primary" href="#">Case Studies</a></li>
+<li><a class="hover:text-primary" href="#">Whitepapers</a></li>
+<li><a class="hover:text-primary" href="#">Environmental Reports</a></li>
+<li><a class="hover:text-primary" href="#">Press Kit</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-sm font-black uppercase tracking-widest text-text-main mb-6">Hubungi Kami</h6>
+<div class="flex flex-col gap-4 text-sm text-text-muted font-medium">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> research@ecostats.id</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Jakarta Intelligence Hub</div>
+<div class="flex gap-4 mt-2">
+<div class="size-8 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-primary/10 transition-colors"><span class="material-symbols-outlined text-sm">public</span></div>
+<div class="size-8 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-primary/10 transition-colors"><span class="material-symbols-outlined text-sm">forum</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-bold text-gray-400 uppercase tracking-widest">
+<div>© 2024 ECOSTATS SMART EDUCATION. ALL RIGHTS RESERVED.</div>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
